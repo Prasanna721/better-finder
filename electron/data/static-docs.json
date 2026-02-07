@@ -1,0 +1,1352 @@
+[
+  {
+    "filePath": "/Users/prasanna/Documents/Projects/Misc/Archive 001.zip",
+    "fileName": "Archive 001.zip",
+    "fileType": "archive",
+    "extension": ".zip",
+    "size": 27816746,
+    "modified": "2021-04-02T15:02:14.945Z",
+    "parentFolder": "Misc"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Screenshots/ClientA/Presentation 002.pptx",
+    "fileName": "Presentation 002.pptx",
+    "fileType": "presentation",
+    "extension": ".pptx",
+    "size": 871969,
+    "modified": "2026-01-02T04:06:14.405Z",
+    "parentFolder": "ClientA"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Drafts/Q3/Screenshot 003.png",
+    "fileName": "Screenshot 003.png",
+    "fileType": "image",
+    "extension": ".png",
+    "size": 3862005,
+    "modified": "2024-01-29T13:14:38.798Z",
+    "parentFolder": "Q3"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Screenshots/Q3/Script 004.py",
+    "fileName": "Script 004.py",
+    "fileType": "code",
+    "extension": ".py",
+    "size": 47937,
+    "modified": "2025-05-02T10:19:49.433Z",
+    "parentFolder": "Q3"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Notes/ClientB/Photo 005.jpg",
+    "fileName": "Photo 005.jpg",
+    "fileType": "image",
+    "extension": ".jpg",
+    "size": 4514892,
+    "modified": "2025-03-30T02:41:19.518Z",
+    "parentFolder": "ClientB"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Notes/2026/Meeting Notes 006.md",
+    "fileName": "Meeting Notes 006.md",
+    "fileType": "document",
+    "extension": ".md",
+    "size": 25291,
+    "modified": "2023-04-25T12:32:32.267Z",
+    "parentFolder": "2026"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Receipts/ClientB/Invoice 007.pdf",
+    "fileName": "Invoice 007.pdf",
+    "fileType": "document",
+    "extension": ".pdf",
+    "size": 3115550,
+    "modified": "2024-12-06T03:26:00.557Z",
+    "parentFolder": "ClientB"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Work/2026/Recording 008.mp4",
+    "fileName": "Recording 008.mp4",
+    "fileType": "video",
+    "extension": ".mp4",
+    "size": 21992486,
+    "modified": "2024-01-02T13:56:31.687Z",
+    "parentFolder": "2026"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Notes/Q4/Presentation 009.pptx",
+    "fileName": "Presentation 009.pptx",
+    "fileType": "presentation",
+    "extension": ".pptx",
+    "size": 8554669,
+    "modified": "2022-07-30T05:14:26.042Z",
+    "parentFolder": "Q4"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Projects/Misc/Module 010.js",
+    "fileName": "Module 010.js",
+    "fileType": "code",
+    "extension": ".js",
+    "size": 76483,
+    "modified": "2026-01-25T05:33:40.360Z",
+    "parentFolder": "Misc"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Receipts/Q1/Meeting Notes 011.md",
+    "fileName": "Meeting Notes 011.md",
+    "fileType": "document",
+    "extension": ".md",
+    "size": 184213,
+    "modified": "2023-12-28T21:24:34.898Z",
+    "parentFolder": "Q1"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Receipts/Q3/Meeting Notes 012.md",
+    "fileName": "Meeting Notes 012.md",
+    "fileType": "document",
+    "extension": ".md",
+    "size": 36534,
+    "modified": "2021-01-04T19:07:41.606Z",
+    "parentFolder": "Q3"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Temp/ClientB/Script 013.py",
+    "fileName": "Script 013.py",
+    "fileType": "code",
+    "extension": ".py",
+    "size": 54760,
+    "modified": "2024-10-09T16:38:19.878Z",
+    "parentFolder": "ClientB"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Drafts/Q2/Presentation 014.pptx",
+    "fileName": "Presentation 014.pptx",
+    "fileType": "presentation",
+    "extension": ".pptx",
+    "size": 7678498,
+    "modified": "2025-03-19T17:45:48.819Z",
+    "parentFolder": "Q2"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Receipts/2024/Photo 015.jpg",
+    "fileName": "Photo 015.jpg",
+    "fileType": "image",
+    "extension": ".jpg",
+    "size": 5746584,
+    "modified": "2022-08-26T11:35:33.025Z",
+    "parentFolder": "2024"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Drafts/Q1/Budget 016.xlsx",
+    "fileName": "Budget 016.xlsx",
+    "fileType": "spreadsheet",
+    "extension": ".xlsx",
+    "size": 7598985,
+    "modified": "2024-08-20T12:21:08.526Z",
+    "parentFolder": "Q1"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Projects/Q1/Report 017.pdf",
+    "fileName": "Report 017.pdf",
+    "fileType": "document",
+    "extension": ".pdf",
+    "size": 4133417,
+    "modified": "2024-11-12T07:55:12.333Z",
+    "parentFolder": "Q1"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Projects/2024/Screenshot 018.png",
+    "fileName": "Screenshot 018.png",
+    "fileType": "image",
+    "extension": ".png",
+    "size": 2956290,
+    "modified": "2022-09-05T13:31:08.431Z",
+    "parentFolder": "2024"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Notes/2025/Budget 019.xlsx",
+    "fileName": "Budget 019.xlsx",
+    "fileType": "spreadsheet",
+    "extension": ".xlsx",
+    "size": 1659635,
+    "modified": "2024-06-14T15:27:34.799Z",
+    "parentFolder": "2025"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Temp/Q1/Photo 020.jpg",
+    "fileName": "Photo 020.jpg",
+    "fileType": "image",
+    "extension": ".jpg",
+    "size": 3181347,
+    "modified": "2022-09-18T10:25:04.148Z",
+    "parentFolder": "Q1"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Work/Q3/Design 021.sketch",
+    "fileName": "Design 021.sketch",
+    "fileType": "other",
+    "extension": ".sketch",
+    "size": 11283602,
+    "modified": "2025-05-19T17:47:07.827Z",
+    "parentFolder": "Q3"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Screenshots/Archive/Budget 022.xlsx",
+    "fileName": "Budget 022.xlsx",
+    "fileType": "spreadsheet",
+    "extension": ".xlsx",
+    "size": 4692530,
+    "modified": "2021-05-22T09:30:11.391Z",
+    "parentFolder": "Archive"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Screenshots/Q4/Module 023.js",
+    "fileName": "Module 023.js",
+    "fileType": "code",
+    "extension": ".js",
+    "size": 170576,
+    "modified": "2021-04-16T14:38:06.010Z",
+    "parentFolder": "Q4"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Screenshots/2026/Design 024.sketch",
+    "fileName": "Design 024.sketch",
+    "fileType": "other",
+    "extension": ".sketch",
+    "size": 13675876,
+    "modified": "2021-12-31T14:35:37.388Z",
+    "parentFolder": "2026"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Projects/2024/Module 025.js",
+    "fileName": "Module 025.js",
+    "fileType": "code",
+    "extension": ".js",
+    "size": 196996,
+    "modified": "2025-11-04T05:32:40.595Z",
+    "parentFolder": "2024"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Work/Internal/Archive 026.zip",
+    "fileName": "Archive 026.zip",
+    "fileType": "archive",
+    "extension": ".zip",
+    "size": 29419559,
+    "modified": "2022-03-24T09:23:05.124Z",
+    "parentFolder": "Internal"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Drafts/Misc/Module 027.js",
+    "fileName": "Module 027.js",
+    "fileType": "code",
+    "extension": ".js",
+    "size": 112907,
+    "modified": "2022-11-22T15:46:44.309Z",
+    "parentFolder": "Misc"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Projects/ClientA/Report 028.pdf",
+    "fileName": "Report 028.pdf",
+    "fileType": "document",
+    "extension": ".pdf",
+    "size": 692071,
+    "modified": "2024-11-20T12:34:50.467Z",
+    "parentFolder": "ClientA"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Work/Q3/Presentation 029.pptx",
+    "fileName": "Presentation 029.pptx",
+    "fileType": "presentation",
+    "extension": ".pptx",
+    "size": 11908637,
+    "modified": "2021-12-18T00:48:01.048Z",
+    "parentFolder": "Q3"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Receipts/Q2/Screenshot 030.png",
+    "fileName": "Screenshot 030.png",
+    "fileType": "image",
+    "extension": ".png",
+    "size": 3795189,
+    "modified": "2021-04-19T07:32:10.419Z",
+    "parentFolder": "Q2"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Temp/Q3/Budget 031.xlsx",
+    "fileName": "Budget 031.xlsx",
+    "fileType": "spreadsheet",
+    "extension": ".xlsx",
+    "size": 1464700,
+    "modified": "2024-10-20T02:39:43.675Z",
+    "parentFolder": "Q3"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Screenshots/ClientB/Design 032.sketch",
+    "fileName": "Design 032.sketch",
+    "fileType": "other",
+    "extension": ".sketch",
+    "size": 13690260,
+    "modified": "2021-06-07T12:11:11.475Z",
+    "parentFolder": "ClientB"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Temp/2025/Meeting Notes 033.md",
+    "fileName": "Meeting Notes 033.md",
+    "fileType": "document",
+    "extension": ".md",
+    "size": 75274,
+    "modified": "2024-04-02T10:15:00.341Z",
+    "parentFolder": "2025"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Receipts/Q2/Plan 034.docx",
+    "fileName": "Plan 034.docx",
+    "fileType": "document",
+    "extension": ".docx",
+    "size": 3418300,
+    "modified": "2022-07-17T12:38:31.031Z",
+    "parentFolder": "Q2"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Work/Q4/Script 035.py",
+    "fileName": "Script 035.py",
+    "fileType": "code",
+    "extension": ".py",
+    "size": 60432,
+    "modified": "2024-11-18T10:47:26.561Z",
+    "parentFolder": "Q4"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Receipts/Internal/Plan 036.docx",
+    "fileName": "Plan 036.docx",
+    "fileType": "document",
+    "extension": ".docx",
+    "size": 4773122,
+    "modified": "2025-01-10T00:35:08.044Z",
+    "parentFolder": "Internal"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Work/Q4/Presentation 037.pptx",
+    "fileName": "Presentation 037.pptx",
+    "fileType": "presentation",
+    "extension": ".pptx",
+    "size": 753996,
+    "modified": "2023-09-01T11:58:56.832Z",
+    "parentFolder": "Q4"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Drafts/2026/Design 038.sketch",
+    "fileName": "Design 038.sketch",
+    "fileType": "other",
+    "extension": ".sketch",
+    "size": 213288,
+    "modified": "2026-01-12T00:04:52.265Z",
+    "parentFolder": "2026"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Projects/2026/Design 039.sketch",
+    "fileName": "Design 039.sketch",
+    "fileType": "other",
+    "extension": ".sketch",
+    "size": 3773973,
+    "modified": "2021-09-10T09:57:46.349Z",
+    "parentFolder": "2026"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Drafts/Q1/Meeting Notes 040.md",
+    "fileName": "Meeting Notes 040.md",
+    "fileType": "document",
+    "extension": ".md",
+    "size": 7620,
+    "modified": "2023-10-03T17:02:36.367Z",
+    "parentFolder": "Q1"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Projects/2026/Clip 041.mov",
+    "fileName": "Clip 041.mov",
+    "fileType": "video",
+    "extension": ".mov",
+    "size": 52956630,
+    "modified": "2021-04-20T13:38:12.300Z",
+    "parentFolder": "2026"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Drafts/ClientA/Photo 042.jpg",
+    "fileName": "Photo 042.jpg",
+    "fileType": "image",
+    "extension": ".jpg",
+    "size": 3125692,
+    "modified": "2024-10-13T19:57:32.322Z",
+    "parentFolder": "ClientA"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Notes/Q4/Design 043.sketch",
+    "fileName": "Design 043.sketch",
+    "fileType": "other",
+    "extension": ".sketch",
+    "size": 12936328,
+    "modified": "2025-12-16T06:07:44.205Z",
+    "parentFolder": "Q4"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Temp/ClientA/Invoice 044.pdf",
+    "fileName": "Invoice 044.pdf",
+    "fileType": "document",
+    "extension": ".pdf",
+    "size": 1003885,
+    "modified": "2025-10-12T04:58:21.780Z",
+    "parentFolder": "ClientA"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Temp/Archive/Script 045.py",
+    "fileName": "Script 045.py",
+    "fileType": "code",
+    "extension": ".py",
+    "size": 73572,
+    "modified": "2021-10-24T12:48:26.898Z",
+    "parentFolder": "Archive"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Temp/ClientA/Budget 046.xlsx",
+    "fileName": "Budget 046.xlsx",
+    "fileType": "spreadsheet",
+    "extension": ".xlsx",
+    "size": 7258221,
+    "modified": "2023-10-28T21:39:33.808Z",
+    "parentFolder": "ClientA"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Notes/2024/Module 047.js",
+    "fileName": "Module 047.js",
+    "fileType": "code",
+    "extension": ".js",
+    "size": 113470,
+    "modified": "2021-01-08T11:56:02.462Z",
+    "parentFolder": "2024"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Notes/2025/Module 048.js",
+    "fileName": "Module 048.js",
+    "fileType": "code",
+    "extension": ".js",
+    "size": 157282,
+    "modified": "2022-06-17T03:12:14.306Z",
+    "parentFolder": "2025"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Drafts/2026/Report 049.pdf",
+    "fileName": "Report 049.pdf",
+    "fileType": "document",
+    "extension": ".pdf",
+    "size": 1190042,
+    "modified": "2023-09-08T16:03:56.588Z",
+    "parentFolder": "2026"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Drafts/Misc/Design 050.sketch",
+    "fileName": "Design 050.sketch",
+    "fileType": "other",
+    "extension": ".sketch",
+    "size": 10934493,
+    "modified": "2025-04-24T17:47:56.039Z",
+    "parentFolder": "Misc"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Receipts/Q1/Plan 051.docx",
+    "fileName": "Plan 051.docx",
+    "fileType": "document",
+    "extension": ".docx",
+    "size": 1928871,
+    "modified": "2022-12-26T21:18:36.008Z",
+    "parentFolder": "Q1"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Screenshots/Q2/Module 052.js",
+    "fileName": "Module 052.js",
+    "fileType": "code",
+    "extension": ".js",
+    "size": 24915,
+    "modified": "2024-09-05T18:20:19.696Z",
+    "parentFolder": "Q2"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Notes/2024/Clip 053.mov",
+    "fileName": "Clip 053.mov",
+    "fileType": "video",
+    "extension": ".mov",
+    "size": 21775440,
+    "modified": "2025-06-28T14:58:19.408Z",
+    "parentFolder": "2024"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Screenshots/Q3/Photo 054.jpg",
+    "fileName": "Photo 054.jpg",
+    "fileType": "image",
+    "extension": ".jpg",
+    "size": 2076512,
+    "modified": "2021-06-28T16:27:10.246Z",
+    "parentFolder": "Q3"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Notes/Internal/Photo 055.jpg",
+    "fileName": "Photo 055.jpg",
+    "fileType": "image",
+    "extension": ".jpg",
+    "size": 4192188,
+    "modified": "2021-05-08T09:30:13.174Z",
+    "parentFolder": "Internal"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Screenshots/Archive/App 056.app",
+    "fileName": "App 056.app",
+    "fileType": "application",
+    "extension": ".app",
+    "size": 11394588,
+    "modified": "2024-02-04T06:04:04.085Z",
+    "parentFolder": "Archive"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Drafts/2024/Meeting Notes 057.md",
+    "fileName": "Meeting Notes 057.md",
+    "fileType": "document",
+    "extension": ".md",
+    "size": 72345,
+    "modified": "2022-10-16T15:27:25.402Z",
+    "parentFolder": "2024"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Projects/Q2/Script 058.py",
+    "fileName": "Script 058.py",
+    "fileType": "code",
+    "extension": ".py",
+    "size": 2538,
+    "modified": "2023-02-12T20:31:42.434Z",
+    "parentFolder": "Q2"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Notes/2025/Photo 059.jpg",
+    "fileName": "Photo 059.jpg",
+    "fileType": "image",
+    "extension": ".jpg",
+    "size": 1936264,
+    "modified": "2024-08-01T09:54:13.627Z",
+    "parentFolder": "2025"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Work/Q3/Screenshot 060.png",
+    "fileName": "Screenshot 060.png",
+    "fileType": "image",
+    "extension": ".png",
+    "size": 4212568,
+    "modified": "2021-12-23T11:19:15.196Z",
+    "parentFolder": "Q3"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Projects/2025/Photo 061.jpg",
+    "fileName": "Photo 061.jpg",
+    "fileType": "image",
+    "extension": ".jpg",
+    "size": 5216236,
+    "modified": "2022-06-25T06:56:35.111Z",
+    "parentFolder": "2025"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Receipts/Internal/Meeting Notes 062.md",
+    "fileName": "Meeting Notes 062.md",
+    "fileType": "document",
+    "extension": ".md",
+    "size": 136846,
+    "modified": "2025-04-29T15:09:52.460Z",
+    "parentFolder": "Internal"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Screenshots/2026/Script 063.py",
+    "fileName": "Script 063.py",
+    "fileType": "code",
+    "extension": ".py",
+    "size": 14821,
+    "modified": "2024-06-28T13:03:08.520Z",
+    "parentFolder": "2026"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Screenshots/Internal/Presentation 064.pptx",
+    "fileName": "Presentation 064.pptx",
+    "fileType": "presentation",
+    "extension": ".pptx",
+    "size": 8777064,
+    "modified": "2025-10-03T19:07:49.060Z",
+    "parentFolder": "Internal"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Projects/Internal/Photo 065.jpg",
+    "fileName": "Photo 065.jpg",
+    "fileType": "image",
+    "extension": ".jpg",
+    "size": 2486083,
+    "modified": "2021-03-25T03:35:06.743Z",
+    "parentFolder": "Internal"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Notes/2026/Plan 066.docx",
+    "fileName": "Plan 066.docx",
+    "fileType": "document",
+    "extension": ".docx",
+    "size": 140220,
+    "modified": "2022-06-30T14:01:38.216Z",
+    "parentFolder": "2026"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Screenshots/Q2/Photo 067.jpg",
+    "fileName": "Photo 067.jpg",
+    "fileType": "image",
+    "extension": ".jpg",
+    "size": 3621773,
+    "modified": "2024-12-27T15:12:25.311Z",
+    "parentFolder": "Q2"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Projects/Archive/Clip 068.mov",
+    "fileName": "Clip 068.mov",
+    "fileType": "video",
+    "extension": ".mov",
+    "size": 63026329,
+    "modified": "2021-02-28T10:04:50.717Z",
+    "parentFolder": "Archive"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Work/Archive/Archive 069.zip",
+    "fileName": "Archive 069.zip",
+    "fileType": "archive",
+    "extension": ".zip",
+    "size": 3994812,
+    "modified": "2023-02-14T08:00:07.791Z",
+    "parentFolder": "Archive"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Projects/2025/Module 070.js",
+    "fileName": "Module 070.js",
+    "fileType": "code",
+    "extension": ".js",
+    "size": 4665,
+    "modified": "2022-05-01T01:22:44.323Z",
+    "parentFolder": "2025"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Notes/Q1/App 071.app",
+    "fileName": "App 071.app",
+    "fileType": "application",
+    "extension": ".app",
+    "size": 66143576,
+    "modified": "2022-11-21T21:50:08.554Z",
+    "parentFolder": "Q1"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Work/Misc/Recording 072.mp4",
+    "fileName": "Recording 072.mp4",
+    "fileType": "video",
+    "extension": ".mp4",
+    "size": 38246991,
+    "modified": "2025-12-12T00:12:58.845Z",
+    "parentFolder": "Misc"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Notes/Q3/Budget 073.xlsx",
+    "fileName": "Budget 073.xlsx",
+    "fileType": "spreadsheet",
+    "extension": ".xlsx",
+    "size": 250578,
+    "modified": "2025-05-21T17:52:34.575Z",
+    "parentFolder": "Q3"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Drafts/Q1/Photo 074.jpg",
+    "fileName": "Photo 074.jpg",
+    "fileType": "image",
+    "extension": ".jpg",
+    "size": 1003722,
+    "modified": "2025-11-13T20:47:51.663Z",
+    "parentFolder": "Q1"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Drafts/Q3/Plan 075.docx",
+    "fileName": "Plan 075.docx",
+    "fileType": "document",
+    "extension": ".docx",
+    "size": 3605150,
+    "modified": "2022-09-29T09:24:51.111Z",
+    "parentFolder": "Q3"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Receipts/Q4/Recording 076.mp4",
+    "fileName": "Recording 076.mp4",
+    "fileType": "video",
+    "extension": ".mp4",
+    "size": 79685334,
+    "modified": "2022-03-08T19:17:22.766Z",
+    "parentFolder": "Q4"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Projects/2026/Dataset 077.csv",
+    "fileName": "Dataset 077.csv",
+    "fileType": "spreadsheet",
+    "extension": ".csv",
+    "size": 565054,
+    "modified": "2024-05-29T09:47:39.812Z",
+    "parentFolder": "2026"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Receipts/Q3/Invoice 078.pdf",
+    "fileName": "Invoice 078.pdf",
+    "fileType": "document",
+    "extension": ".pdf",
+    "size": 4162389,
+    "modified": "2022-10-02T19:25:08.389Z",
+    "parentFolder": "Q3"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Projects/Archive/Report 079.pdf",
+    "fileName": "Report 079.pdf",
+    "fileType": "document",
+    "extension": ".pdf",
+    "size": 2828923,
+    "modified": "2021-08-22T22:54:17.925Z",
+    "parentFolder": "Archive"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Temp/Internal/Archive 080.zip",
+    "fileName": "Archive 080.zip",
+    "fileType": "archive",
+    "extension": ".zip",
+    "size": 25523244,
+    "modified": "2023-01-08T11:12:53.355Z",
+    "parentFolder": "Internal"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Projects/Q4/Design 081.sketch",
+    "fileName": "Design 081.sketch",
+    "fileType": "other",
+    "extension": ".sketch",
+    "size": 7916680,
+    "modified": "2024-04-20T08:42:21.579Z",
+    "parentFolder": "Q4"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Work/Q2/Budget 082.xlsx",
+    "fileName": "Budget 082.xlsx",
+    "fileType": "spreadsheet",
+    "extension": ".xlsx",
+    "size": 5685910,
+    "modified": "2021-11-03T22:34:28.626Z",
+    "parentFolder": "Q2"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Drafts/ClientB/Photo 083.jpg",
+    "fileName": "Photo 083.jpg",
+    "fileType": "image",
+    "extension": ".jpg",
+    "size": 3073737,
+    "modified": "2023-02-28T16:17:21.160Z",
+    "parentFolder": "ClientB"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Temp/Q3/Plan 084.docx",
+    "fileName": "Plan 084.docx",
+    "fileType": "document",
+    "extension": ".docx",
+    "size": 1843766,
+    "modified": "2022-08-14T06:36:45.451Z",
+    "parentFolder": "Q3"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Temp/ClientB/Clip 085.mov",
+    "fileName": "Clip 085.mov",
+    "fileType": "video",
+    "extension": ".mov",
+    "size": 96597556,
+    "modified": "2021-06-11T21:22:28.702Z",
+    "parentFolder": "ClientB"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Projects/ClientA/Design 086.sketch",
+    "fileName": "Design 086.sketch",
+    "fileType": "other",
+    "extension": ".sketch",
+    "size": 921881,
+    "modified": "2021-08-16T19:42:26.931Z",
+    "parentFolder": "ClientA"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Work/Archive/Archive 087.zip",
+    "fileName": "Archive 087.zip",
+    "fileType": "archive",
+    "extension": ".zip",
+    "size": 7894026,
+    "modified": "2023-12-17T09:31:47.381Z",
+    "parentFolder": "Archive"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Drafts/Internal/Budget 088.xlsx",
+    "fileName": "Budget 088.xlsx",
+    "fileType": "spreadsheet",
+    "extension": ".xlsx",
+    "size": 5088965,
+    "modified": "2021-08-09T11:18:45.340Z",
+    "parentFolder": "Internal"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Work/Misc/App 089.app",
+    "fileName": "App 089.app",
+    "fileType": "application",
+    "extension": ".app",
+    "size": 8703451,
+    "modified": "2026-01-21T02:11:41.007Z",
+    "parentFolder": "Misc"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Notes/2024/Archive 090.zip",
+    "fileName": "Archive 090.zip",
+    "fileType": "archive",
+    "extension": ".zip",
+    "size": 9321572,
+    "modified": "2024-05-30T04:25:58.861Z",
+    "parentFolder": "2024"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Temp/2025/Clip 091.mov",
+    "fileName": "Clip 091.mov",
+    "fileType": "video",
+    "extension": ".mov",
+    "size": 119877926,
+    "modified": "2024-08-05T13:20:17.030Z",
+    "parentFolder": "2025"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Screenshots/ClientB/Design 092.sketch",
+    "fileName": "Design 092.sketch",
+    "fileType": "other",
+    "extension": ".sketch",
+    "size": 674014,
+    "modified": "2021-09-05T20:41:33.462Z",
+    "parentFolder": "ClientB"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Drafts/Archive/Archive 093.zip",
+    "fileName": "Archive 093.zip",
+    "fileType": "archive",
+    "extension": ".zip",
+    "size": 14546605,
+    "modified": "2025-07-25T01:45:12.469Z",
+    "parentFolder": "Archive"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Receipts/ClientB/Design 094.sketch",
+    "fileName": "Design 094.sketch",
+    "fileType": "other",
+    "extension": ".sketch",
+    "size": 6233980,
+    "modified": "2021-08-06T17:37:31.365Z",
+    "parentFolder": "ClientB"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Screenshots/2026/Script 095.py",
+    "fileName": "Script 095.py",
+    "fileType": "code",
+    "extension": ".py",
+    "size": 94603,
+    "modified": "2025-11-11T19:07:13.522Z",
+    "parentFolder": "2026"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Receipts/Q4/Design 096.sketch",
+    "fileName": "Design 096.sketch",
+    "fileType": "other",
+    "extension": ".sketch",
+    "size": 11326204,
+    "modified": "2021-07-08T23:43:46.235Z",
+    "parentFolder": "Q4"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Temp/2025/Plan 097.docx",
+    "fileName": "Plan 097.docx",
+    "fileType": "document",
+    "extension": ".docx",
+    "size": 922968,
+    "modified": "2024-07-31T06:30:21.724Z",
+    "parentFolder": "2025"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Screenshots/ClientA/Presentation 098.pptx",
+    "fileName": "Presentation 098.pptx",
+    "fileType": "presentation",
+    "extension": ".pptx",
+    "size": 7908371,
+    "modified": "2026-01-25T00:23:58.657Z",
+    "parentFolder": "ClientA"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Temp/Q2/Clip 099.mov",
+    "fileName": "Clip 099.mov",
+    "fileType": "video",
+    "extension": ".mov",
+    "size": 47172191,
+    "modified": "2024-02-03T21:28:49.405Z",
+    "parentFolder": "Q2"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Projects/Q1/Photo 100.jpg",
+    "fileName": "Photo 100.jpg",
+    "fileType": "image",
+    "extension": ".jpg",
+    "size": 860026,
+    "modified": "2022-01-11T10:38:05.491Z",
+    "parentFolder": "Q1"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Notes/Archive/Budget 101.xlsx",
+    "fileName": "Budget 101.xlsx",
+    "fileType": "spreadsheet",
+    "extension": ".xlsx",
+    "size": 1850700,
+    "modified": "2023-01-10T15:56:46.176Z",
+    "parentFolder": "Archive"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Temp/Q4/Report 102.pdf",
+    "fileName": "Report 102.pdf",
+    "fileType": "document",
+    "extension": ".pdf",
+    "size": 386443,
+    "modified": "2025-08-10T13:52:17.388Z",
+    "parentFolder": "Q4"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Screenshots/Q1/Design 103.sketch",
+    "fileName": "Design 103.sketch",
+    "fileType": "other",
+    "extension": ".sketch",
+    "size": 8232526,
+    "modified": "2025-03-02T22:38:55.855Z",
+    "parentFolder": "Q1"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Drafts/2024/Presentation 104.pptx",
+    "fileName": "Presentation 104.pptx",
+    "fileType": "presentation",
+    "extension": ".pptx",
+    "size": 1175110,
+    "modified": "2024-10-25T03:57:08.574Z",
+    "parentFolder": "2024"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Temp/Q1/Dataset 105.csv",
+    "fileName": "Dataset 105.csv",
+    "fileType": "spreadsheet",
+    "extension": ".csv",
+    "size": 1555578,
+    "modified": "2023-12-22T21:38:32.346Z",
+    "parentFolder": "Q1"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Work/ClientB/Archive 106.zip",
+    "fileName": "Archive 106.zip",
+    "fileType": "archive",
+    "extension": ".zip",
+    "size": 18273952,
+    "modified": "2022-05-23T20:33:39.928Z",
+    "parentFolder": "ClientB"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Receipts/Q4/Module 107.js",
+    "fileName": "Module 107.js",
+    "fileType": "code",
+    "extension": ".js",
+    "size": 1303,
+    "modified": "2022-01-31T22:13:15.947Z",
+    "parentFolder": "Q4"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Work/2026/Recording 108.mp4",
+    "fileName": "Recording 108.mp4",
+    "fileType": "video",
+    "extension": ".mp4",
+    "size": 74122214,
+    "modified": "2024-04-02T18:59:29.017Z",
+    "parentFolder": "2026"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Drafts/ClientA/Invoice 109.pdf",
+    "fileName": "Invoice 109.pdf",
+    "fileType": "document",
+    "extension": ".pdf",
+    "size": 4310434,
+    "modified": "2021-10-01T14:31:01.837Z",
+    "parentFolder": "ClientA"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Notes/Archive/Clip 110.mov",
+    "fileName": "Clip 110.mov",
+    "fileType": "video",
+    "extension": ".mov",
+    "size": 76308640,
+    "modified": "2024-10-10T12:19:21.022Z",
+    "parentFolder": "Archive"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Work/Q2/Screenshot 111.png",
+    "fileName": "Screenshot 111.png",
+    "fileType": "image",
+    "extension": ".png",
+    "size": 4569025,
+    "modified": "2024-06-07T01:34:14.977Z",
+    "parentFolder": "Q2"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Receipts/ClientB/Dataset 112.csv",
+    "fileName": "Dataset 112.csv",
+    "fileType": "spreadsheet",
+    "extension": ".csv",
+    "size": 350422,
+    "modified": "2025-05-07T09:28:11.718Z",
+    "parentFolder": "ClientB"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Drafts/Q4/Budget 113.xlsx",
+    "fileName": "Budget 113.xlsx",
+    "fileType": "spreadsheet",
+    "extension": ".xlsx",
+    "size": 1876758,
+    "modified": "2023-09-27T08:44:32.791Z",
+    "parentFolder": "Q4"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Work/Misc/Archive 114.zip",
+    "fileName": "Archive 114.zip",
+    "fileType": "archive",
+    "extension": ".zip",
+    "size": 16005464,
+    "modified": "2021-09-21T03:40:22.135Z",
+    "parentFolder": "Misc"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Drafts/ClientB/Photo 115.jpg",
+    "fileName": "Photo 115.jpg",
+    "fileType": "image",
+    "extension": ".jpg",
+    "size": 2241572,
+    "modified": "2021-01-20T14:19:20.296Z",
+    "parentFolder": "ClientB"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Screenshots/2025/Budget 116.xlsx",
+    "fileName": "Budget 116.xlsx",
+    "fileType": "spreadsheet",
+    "extension": ".xlsx",
+    "size": 1076529,
+    "modified": "2024-03-21T04:14:44.563Z",
+    "parentFolder": "2025"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Drafts/2026/Screenshot 117.png",
+    "fileName": "Screenshot 117.png",
+    "fileType": "image",
+    "extension": ".png",
+    "size": 6374848,
+    "modified": "2023-05-08T04:37:42.466Z",
+    "parentFolder": "2026"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Receipts/Q4/Archive 118.zip",
+    "fileName": "Archive 118.zip",
+    "fileType": "archive",
+    "extension": ".zip",
+    "size": 11592762,
+    "modified": "2022-03-15T15:23:27.854Z",
+    "parentFolder": "Q4"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Work/Archive/Meeting Notes 119.md",
+    "fileName": "Meeting Notes 119.md",
+    "fileType": "document",
+    "extension": ".md",
+    "size": 168926,
+    "modified": "2022-10-13T20:14:52.877Z",
+    "parentFolder": "Archive"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Work/ClientB/Design 120.sketch",
+    "fileName": "Design 120.sketch",
+    "fileType": "other",
+    "extension": ".sketch",
+    "size": 4120969,
+    "modified": "2021-07-10T23:00:23.190Z",
+    "parentFolder": "ClientB"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Notes/Internal/Module 121.js",
+    "fileName": "Module 121.js",
+    "fileType": "code",
+    "extension": ".js",
+    "size": 126763,
+    "modified": "2025-12-06T10:52:41.671Z",
+    "parentFolder": "Internal"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Receipts/2026/Design 122.sketch",
+    "fileName": "Design 122.sketch",
+    "fileType": "other",
+    "extension": ".sketch",
+    "size": 317669,
+    "modified": "2024-08-14T11:16:09.921Z",
+    "parentFolder": "2026"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Temp/Misc/Presentation 123.pptx",
+    "fileName": "Presentation 123.pptx",
+    "fileType": "presentation",
+    "extension": ".pptx",
+    "size": 3878510,
+    "modified": "2023-03-27T17:58:31.256Z",
+    "parentFolder": "Misc"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Projects/Q1/Dataset 124.csv",
+    "fileName": "Dataset 124.csv",
+    "fileType": "spreadsheet",
+    "extension": ".csv",
+    "size": 2913794,
+    "modified": "2023-06-13T12:47:47.479Z",
+    "parentFolder": "Q1"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Projects/2026/Archive 125.zip",
+    "fileName": "Archive 125.zip",
+    "fileType": "archive",
+    "extension": ".zip",
+    "size": 1699720,
+    "modified": "2022-03-10T12:35:11.003Z",
+    "parentFolder": "2026"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Temp/Q3/Budget 126.xlsx",
+    "fileName": "Budget 126.xlsx",
+    "fileType": "spreadsheet",
+    "extension": ".xlsx",
+    "size": 7376103,
+    "modified": "2021-07-03T20:53:08.961Z",
+    "parentFolder": "Q3"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Temp/2024/Design 127.sketch",
+    "fileName": "Design 127.sketch",
+    "fileType": "other",
+    "extension": ".sketch",
+    "size": 1796309,
+    "modified": "2022-01-18T05:52:10.529Z",
+    "parentFolder": "2024"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Screenshots/2026/Report 128.pdf",
+    "fileName": "Report 128.pdf",
+    "fileType": "document",
+    "extension": ".pdf",
+    "size": 1222173,
+    "modified": "2021-10-07T05:15:21.388Z",
+    "parentFolder": "2026"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Temp/ClientB/Clip 129.mov",
+    "fileName": "Clip 129.mov",
+    "fileType": "video",
+    "extension": ".mov",
+    "size": 14683062,
+    "modified": "2023-08-03T17:21:07.237Z",
+    "parentFolder": "ClientB"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Projects/Q2/Report 130.pdf",
+    "fileName": "Report 130.pdf",
+    "fileType": "document",
+    "extension": ".pdf",
+    "size": 4273321,
+    "modified": "2024-01-02T15:16:26.838Z",
+    "parentFolder": "Q2"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Work/ClientA/Budget 131.xlsx",
+    "fileName": "Budget 131.xlsx",
+    "fileType": "spreadsheet",
+    "extension": ".xlsx",
+    "size": 1675396,
+    "modified": "2022-04-13T02:28:23.123Z",
+    "parentFolder": "ClientA"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Screenshots/2025/Clip 132.mov",
+    "fileName": "Clip 132.mov",
+    "fileType": "video",
+    "extension": ".mov",
+    "size": 9481077,
+    "modified": "2022-01-07T04:26:33.038Z",
+    "parentFolder": "2025"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Temp/ClientB/Report 133.pdf",
+    "fileName": "Report 133.pdf",
+    "fileType": "document",
+    "extension": ".pdf",
+    "size": 689035,
+    "modified": "2021-04-17T05:53:16.055Z",
+    "parentFolder": "ClientB"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Notes/Q4/Presentation 134.pptx",
+    "fileName": "Presentation 134.pptx",
+    "fileType": "presentation",
+    "extension": ".pptx",
+    "size": 591160,
+    "modified": "2025-10-30T20:22:14.845Z",
+    "parentFolder": "Q4"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Drafts/Q4/Recording 135.mp4",
+    "fileName": "Recording 135.mp4",
+    "fileType": "video",
+    "extension": ".mp4",
+    "size": 25270216,
+    "modified": "2021-10-03T03:52:27.579Z",
+    "parentFolder": "Q4"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Temp/Archive/Meeting Notes 136.md",
+    "fileName": "Meeting Notes 136.md",
+    "fileType": "document",
+    "extension": ".md",
+    "size": 198648,
+    "modified": "2022-04-23T09:07:03.542Z",
+    "parentFolder": "Archive"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Receipts/Q3/Plan 137.docx",
+    "fileName": "Plan 137.docx",
+    "fileType": "document",
+    "extension": ".docx",
+    "size": 3533420,
+    "modified": "2021-03-22T03:29:32.248Z",
+    "parentFolder": "Q3"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Screenshots/ClientA/Script 138.py",
+    "fileName": "Script 138.py",
+    "fileType": "code",
+    "extension": ".py",
+    "size": 38303,
+    "modified": "2025-12-07T23:06:25.159Z",
+    "parentFolder": "ClientA"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Receipts/Archive/Screenshot 139.png",
+    "fileName": "Screenshot 139.png",
+    "fileType": "image",
+    "extension": ".png",
+    "size": 783748,
+    "modified": "2024-06-28T01:22:50.416Z",
+    "parentFolder": "Archive"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Screenshots/Q4/Module 140.js",
+    "fileName": "Module 140.js",
+    "fileType": "code",
+    "extension": ".js",
+    "size": 34057,
+    "modified": "2024-06-28T03:21:59.061Z",
+    "parentFolder": "Q4"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Drafts/Q2/Budget 141.xlsx",
+    "fileName": "Budget 141.xlsx",
+    "fileType": "spreadsheet",
+    "extension": ".xlsx",
+    "size": 5839722,
+    "modified": "2024-05-26T14:46:02.146Z",
+    "parentFolder": "Q2"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Projects/ClientB/Dataset 142.csv",
+    "fileName": "Dataset 142.csv",
+    "fileType": "spreadsheet",
+    "extension": ".csv",
+    "size": 2949159,
+    "modified": "2021-12-09T23:01:32.196Z",
+    "parentFolder": "ClientB"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Receipts/Q1/Photo 143.jpg",
+    "fileName": "Photo 143.jpg",
+    "fileType": "image",
+    "extension": ".jpg",
+    "size": 3979777,
+    "modified": "2023-05-10T20:52:20.306Z",
+    "parentFolder": "Q1"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Screenshots/ClientA/Screenshot 144.png",
+    "fileName": "Screenshot 144.png",
+    "fileType": "image",
+    "extension": ".png",
+    "size": 4428429,
+    "modified": "2023-06-17T19:25:46.386Z",
+    "parentFolder": "ClientA"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Notes/2024/Invoice 145.pdf",
+    "fileName": "Invoice 145.pdf",
+    "fileType": "document",
+    "extension": ".pdf",
+    "size": 809975,
+    "modified": "2021-04-29T01:57:05.273Z",
+    "parentFolder": "2024"
+  },
+  {
+    "filePath": "/Users/prasanna/Downloads/Temp/Q4/Meeting Notes 146.md",
+    "fileName": "Meeting Notes 146.md",
+    "fileType": "document",
+    "extension": ".md",
+    "size": 13796,
+    "modified": "2024-12-15T12:17:44.300Z",
+    "parentFolder": "Q4"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Projects/2026/Script 147.py",
+    "fileName": "Script 147.py",
+    "fileType": "code",
+    "extension": ".py",
+    "size": 15180,
+    "modified": "2023-04-25T07:12:31.454Z",
+    "parentFolder": "2026"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Projects/Misc/Presentation 148.pptx",
+    "fileName": "Presentation 148.pptx",
+    "fileType": "presentation",
+    "extension": ".pptx",
+    "size": 7419548,
+    "modified": "2023-04-11T22:37:12.819Z",
+    "parentFolder": "Misc"
+  },
+  {
+    "filePath": "/Users/prasanna/Desktop/Drafts/Q2/Plan 149.docx",
+    "fileName": "Plan 149.docx",
+    "fileType": "document",
+    "extension": ".docx",
+    "size": 1433017,
+    "modified": "2024-07-17T21:14:40.634Z",
+    "parentFolder": "Q2"
+  },
+  {
+    "filePath": "/Users/prasanna/Documents/Notes/Q4/Design 150.sketch",
+    "fileName": "Design 150.sketch",
+    "fileType": "other",
+    "extension": ".sketch",
+    "size": 13862297,
+    "modified": "2025-08-14T09:00:09.044Z",
+    "parentFolder": "Q4"
+  }
+]

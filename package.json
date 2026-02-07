@@ -1,0 +1,37 @@
+{
+  "name": "better-finder",
+  "version": "1.0.0",
+  "description": "Spotlight-like semantic file search using local embeddings",
+  "type": "module",
+  "main": "electron/main.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "electron": "electron .",
+    "electron:dev": "concurrently \"vite\" \"wait-on http://localhost:5173 && cross-env VITE_DEV_SERVER_URL=http://localhost:5173 electron .\"",
+    "start": "npm run build && electron ."
+  },
+  "keywords": [
+    "electron",
+    "semantic-search",
+    "spotlight",
+    "file-search"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@huggingface/tokenizers": "^0.1.1",
+    "hnswlib-node": "^1.4.2",
+    "onnxruntime-node": "^1.16.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.1",
+    "concurrently": "^8.2.2",
+    "cross-env": "^7.0.3",
+    "electron": "^28.1.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "vite": "^5.0.11",
+    "wait-on": "^7.2.0"
+  }
+}

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Better Finder - Test</title>
+  <style>
+    body { font-family: system-ui; max-width: 800px; margin: 40px auto; padding: 20px; }
+    #log { background: #1a1a1a; color: #0f0; padding: 20px; border-radius: 8px; font-family: monospace; white-space: pre-wrap; height: 400px; overflow-y: auto; }
+    input { width: 100%; padding: 12px; font-size: 16px; margin: 10px 0; box-sizing: border-box; }
+    button { padding: 12px 24px; font-size: 16px; cursor: pointer; }
+    #results { margin-top: 20px; }
+    .result { background: #f5f5f5; padding: 10px; margin: 5px 0; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Better Finder - Vector Search Test</h1>
+  <div id="log">Initializing...</div>
+
+  <div id="search-ui" style="display: none;">
+    <input type="text" id="query" placeholder="Enter semantic search query...">
+    <button onclick="doSearch()">Search</button>
+    <div id="results"></div>
+  </div>
+
+  <script type="module">
+    import { VectorSearch } from 'https://esm.sh/@supermemory/local@0.1.3';
+
+    const log = document.getElementById('log');
+    const searchUI = document.getElementById('search-ui');
+
+    function addLog(msg) {
+      log.textContent += '\n' + msg;
+      log.scrollTop = log.scrollHeight;
+    }
+
+    let db;
+
+    async function init() {
+      try {
+        addLog('Creating vector database...');
+        db = await VectorSearch.create({
+          onProgress: (stage, progress) => {
+            addLog(`  ${stage}: ${progress}%`);
+          }
+        });
+        addLog('Database created!');
+
+        // Add test documents
+        const docs = [
+          'JavaScript is a programming language for the web',
+          'Python is great for machine learning and data science',
+          'Rust is a systems programming language focused on safety',
+          'React is a JavaScript library for building user interfaces',
+          'Node.js allows running JavaScript on the server',
+          'TypeScript adds static types to JavaScript',
+          'Docker containers package applications with dependencies',
+          'Kubernetes orchestrates container deployments',
+          'PostgreSQL is a relational database',
+          'MongoDB stores documents in JSON format',
+          'Redis is an in-memory key-value store',
+          'GraphQL is a query language for APIs',
+        ];
+
+        addLog('\nAdding documents...');
+        for (const doc of docs) {
+          await db.add(doc);
+          addLog(`  Added: "${doc.substring(0, 50)}..."`);
+        }
+
+        addLog('\n✓ Ready! Try searching below.');
+        searchUI.style.display = 'block';
+
+        // Expose for global search
+        window.db = db;
+
+      } catch (err) {
+        addLog('Error: ' + err.message);
+        console.error(err);
+      }
+    }
+
+    window.doSearch = async function() {
+      const query = document.getElementById('query').value;
+      if (!query) return;
+
+      addLog(`\nSearching: "${query}"`);
+      const results = await db.search(query);
+
+      const resultsDiv = document.getElementById('results');
+      resultsDiv.innerHTML = '<h3>Results:</h3>' +
+        results.map((r, i) => `
+          <div class="result">
+            <strong>#${i+1}</strong> (score: ${r.score?.toFixed(4) || 'N/A'})<br>
+            ${r.text}
+          </div>
+        `).join('');
+
+      addLog(`Found ${results.length} results`);
+    };
+
+    init();
+  </script>
+</body>
+</html>
